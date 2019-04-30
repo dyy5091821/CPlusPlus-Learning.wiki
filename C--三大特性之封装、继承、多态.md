@@ -1,1 +1,1 @@
-![C++](https://blog.csdn.net/skysongkran/article/details/82012698)
+[C++三大特性](https://blog.csdn.net/skysongkran/article/details/82012698)
